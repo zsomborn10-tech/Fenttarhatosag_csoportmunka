@@ -1,84 +1,104 @@
 
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    background-color: #eeeeee;
 }
 
+.oldal {
+    width: 1500px;
+    height: 1250px;
+    margin: auto;
+    background-image: url("kepek/háttér.png");
+    background-size: cover;
+    background-position: center;
+    border: 1px solid black;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 150px 100px 1fr 120px;
+    justify-items: center;
+    align-items: center;
+}
 
 header {
-    width: 60%;
-    min-height: 75px;
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 1200px;
+    height: 120px;
+
+    background-color: rgb(52, 67, 122);
     border: 1px solid black;
     border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 10px;
-    text-align: center;
-}
 
+    display: grid;
+    place-items: center;
 
-nav {
-    width: 90%;
-    margin-top: 70px;
+    font-size: 28px;
 }
 
 .divek {
-    display: flex;
-    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    justify-content: space-evenly;
     align-items: center;
+    font-size: 30px;
+
+    padding: 0;
     list-style: none;
-    gap: 20px;
 }
 
 .divek li {
-    width: 20%;
-    min-height: 65px;
-    border: 1px solid black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    width: 125px;
+    height: 100px;
+    margin: 0;
+
+    background-color: rgb(52, 67, 122);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 40px;
+
+    display: grid;
+    place-items: center;
     text-align: center;
 }
 
 .divek a {
     text-decoration: none;
     color: black;
-    padding: 10px;
+    font-size: 20px;
 }
 
+main {
+    grid-column: 1;
+    grid-row: 3;
+
+    width: 100%;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+main img {
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+}
 
 footer {
-    width: 60%;
-    min-height: 75px;
+    grid-column: 1;
+
+    width: 1200px;
+    height: 100px;
+
+    background-color: rgb(52, 67, 122);
     border: 1px solid black;
     border-radius: 10px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: auto;
-    margin-bottom: 10px;
-}
 
+    display: grid;
+    place-items: center;
 
-@media (max-width: 600px) {
-    .divek {
-        flex-wrap: wrap;
-    }
-
-    .divek li {
-        width: 45%;
-    }
-
-    header, footer {
-        width: 90%;
-    }
+    font-size: 18px;
 }
