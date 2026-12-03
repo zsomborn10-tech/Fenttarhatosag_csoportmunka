@@ -72,13 +72,13 @@ header {
 }
 
 main {
+    border: solid 1px black;
+    border-radius: 30px;
     grid-column: 1;
     grid-row: 3;
 
-    width: 100%;
     display: grid;
     place-items: center;
-    padding: 20px;
 }
 
 main img {
@@ -101,4 +101,8 @@ footer {
     place-items: center;
 
     font-size: 18px;
+}
+
+.kep{
+    border-radius: 30px;
 }
